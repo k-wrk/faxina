@@ -1,0 +1,18 @@
+[project]
+name = "faxina"
+version = "1.0.0"
+description = "TUI for safe project cleanup (verified git push + system trash)"
+license = "MIT"
+homepage = "https://github.com/k-wrk/faxina"
+
+[tap]
+repo = "k-wrk/homebrew-tap"
+branch = "main"
+
+[build]
+type = "cargo"
+dependencies = ["git"]
+build_dependencies = ["rust"]
+
+[hooks]
+files = ["Cargo.toml"]
